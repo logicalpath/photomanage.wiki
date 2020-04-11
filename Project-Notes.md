@@ -21,4 +21,6 @@ April 11, 2020: This is a current task. The idea is to take the images in severa
 * Filename extensions to keep:
   * JPG, jpg, MOV, mov, NEF, PNG, png, m4v, MP4, mp4, JPEG, jpeg 
 
+* Which Date shows the actual date the photo was taken? Determine which files have Date Created. For the files that do not have Date Created, use another date.
+
 
