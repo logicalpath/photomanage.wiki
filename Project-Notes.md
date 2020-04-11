@@ -25,8 +25,7 @@ April 11, 2020: This is a current task. The idea is to take the images in severa
 
 Determine which jpeg files do not have Date Created and display the File Modification date (provide by file system - not EXIF)
 
-`exiftool -s -G -r -filename -filemodifydate -if '(not $createdate) and $filetype eq "JPEG"' ./Masters
-`
+`exiftool -r -filename -filemodifydate -if '(not $createdate) and $filetype eq "JPEG"' ./Masters`
 
 Determine the filetypes for files that are not 'jpeg'
 
