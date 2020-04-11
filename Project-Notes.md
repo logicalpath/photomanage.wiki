@@ -5,7 +5,11 @@ This project is for managing media files on disk and placing these files into a 
 
 # Source
 ## Google Photos
+Photos have been downloaded from Google via Takeout. The zip files are expanded and live on external drive. These photos are group by GP Albums (some of which correspond to old Aperture libraries) 
+
 ## Flickr
+Zip files from downloads have been expanded and stored on external drive by year
+
 ## Apple Photo Libraries
 
 * Photos that have the same relative filename can be different photos! So can't rely on that filename, obviously. I need to have a scheme that names each file uniquely as if all photos would be in the same directory.
