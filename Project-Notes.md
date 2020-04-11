@@ -23,9 +23,10 @@ April 11, 2020: This is a current task. The idea is to take the images in severa
 
 * Which Date shows the actual date the photo was taken? Determine which files have Date Created. For the files that do not have Date Created, use another date.
 
-Determine which files do not have Date Created and display the File Modification date (provide by file system - not EXIF)
+Determine which jpeg files do not have Date Created and display the File Modification date (provide by file system - not EXIF)
 
-`exiftool -s -G -r -filetype -filemodifydate -if ' $filetype ne  "JPEG"' ./Masters`
+`exiftool -s -G -r -filename -filemodifydate -if '(not $createdate) and $filetype eq "JPEG"' ./Masters
+`
 
 Determine the filetypes for files that are not 'jpeg'
 
