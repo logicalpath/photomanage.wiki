@@ -29,7 +29,7 @@ Determine which jpeg files do not have Date Created and display the File Modific
 
 Determine the filetypes for files that are not 'jpeg'
 
-`exiftool -s -G -r -filetype -filemodifydate -if ' $filetype ne  "JPEG"' ./Masters`
+`exiftool -r -filetype -filemodifydate -if ' $filetype ne  "JPEG"' ./Masters`
 
 
 
