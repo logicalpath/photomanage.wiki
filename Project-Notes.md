@@ -32,6 +32,10 @@ Determine the filetypes for files that are not 'jpeg'
 
 `exiftool -r -filetype -filemodifydate -if ' $filetype ne  "JPEG"' ./Masters`
 
+Create a csv file
+`exiftool -csv -r -filetype -filemodifydate -if ' $filetype ne "JPEG"' ./Masters > out.csv`
+
+
 
 
 
