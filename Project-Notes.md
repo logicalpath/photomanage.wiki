@@ -15,6 +15,7 @@ Zip files from downloads have been expanded and stored on external drive by year
 ## Apple Photo Libraries
 April 11, 2020: This is a current task. The idea is to take the images in several libraries (Masters) and move them into folders according to Year/Month. Below are notes that inform the process:
 
+* To choose the library to open in Photos, press the Option key while starting Photos
 
 * Photos that have the same relative filename can be different photos! So can't rely on that filename, obviously. I need to have a scheme that names each file uniquely as if all photos would be in the same directory.
 
