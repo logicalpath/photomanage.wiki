@@ -13,6 +13,7 @@ Photos have been downloaded from Google via Takeout. The zip files are expanded 
 Zip files from downloads have been expanded and stored on external drive by year
 
 ## Apple Photo Libraries
+April 12, 2020: Update - I used the Apple Photos app to export the photos. I made Smart Albums based on year for each of the Photos Libraries. Then I just Exported the contents of the Smart Albums to a directory on disk.
 April 11, 2020: This is a current task. The idea is to take the images in several libraries (Masters) and move them into folders according to Year/Month. Below are notes that inform the process:
 
 * To choose the library to open in Photos, press the Option key while starting Photos
