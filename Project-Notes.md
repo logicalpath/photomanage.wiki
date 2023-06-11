@@ -38,7 +38,8 @@ Create a csv file
 `exiftool -csv -r -filetype -filemodifydate -if ' $filetype ne "JPEG"' ./Masters > out.csv`
 
 Using the command line to copy a file and preserving Create Date, Date/Time Original
-` cp -p file1 file2`
+
+`cp -p file1 file2`
 
 
 
