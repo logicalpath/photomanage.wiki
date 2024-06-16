@@ -1,6 +1,3 @@
-
-# Photos & Videos Gathered 
-
 ## What I have
 
 [Photomanage](https://github.com/logicalpath/photomanage) is a repo for managing personal photos. Currently, this is for managing a static set of photos and videos. There are about 33,000 files totaling 141 Gigabytes. The database maps exif data to all the files. A table of thumbprints exists for about 31,800 files (only 15 images failed to produce thumbprints). There are about 1,100 video files. 
