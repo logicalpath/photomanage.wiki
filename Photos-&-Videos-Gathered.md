@@ -28,7 +28,7 @@ As for culling videos, all I got at the moment is ‘just watch the video’. I�
 
 ### Using Datasette
 
-I use [Datasette](https://datasette.io) to help me explore the metadata. I can also look at thumbprints and identify files that I want to remove. I could accomplish this by adding a checkmark in a UI/Page display of images, then create a separate table listing the files to remove.
+I use [Datasette](https://datasette.io) to help me explore the metadata. I can also look at thumbprints and identify files that I want to remove. I could accomplish this by ~adding a checkbox in a UI/Page display of images~, then create a separate table listing the files to remove. Note: After an office hour session with Simon Willison, he added a [checkbox capability](https://simonwillison.net/2024/Aug/16/datasette-checkbox/)!
 
 The mechanism to actually remove the file from the WIP collection is TBD. The notion I have is that a table or tables will contain the filenames of the file to remove (or not include). The difference is to physically remove the file or not copy it to the next collection in the processing step, which I will call the ‘curated collection’. Currently, the WIP collection has subdirectories named 0 - F, under a directory name ‘uuid’. Inside each directory are files with names that start with that character. The filenames are UUID’s that were generated when files were renamed in their original directories. The files were then moved to subdirectories under ‘uuid’:
 
